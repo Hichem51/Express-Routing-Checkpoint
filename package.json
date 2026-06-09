@@ -1,0 +1,13 @@
+{
+  "name": "express-routing-checkpoint",
+  "version": "1.0.0",
+  "description": "Express routing checkpoint using EJS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
